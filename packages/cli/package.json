@@ -35,16 +35,16 @@
     "@tokx/core": "workspace:*",
     "cli-table3": "^0.6.5",
     "clipboardy": "^5.3.2",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "gradient-string": "^3.0.0",
     "ora": "9",
     "picocolors": "^1.1.1",
     "terminal-link": "^5.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tsup": "^9.0.0",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.1"
   },
   "engines": {
     "node": ">=22"

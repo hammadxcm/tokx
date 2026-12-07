@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "formatter": {
     "enabled": true,
     "indentStyle": "space",
@@ -29,6 +29,16 @@
         "noUnusedImports": "error",
         "noUnusedVariables": "error"
       }
+    }
+  },
+  "markdown": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+  "yaml": {
+    "formatter": {
+      "enabled": false
     }
   },
   "css": {
