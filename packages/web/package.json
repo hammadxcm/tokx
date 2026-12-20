@@ -13,17 +13,17 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
-    "@astrojs/react": "^7.1.9",
-    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/react": "^7.1.10",
+    "@astrojs/sitemap": "^3.7.8",
     "@tokx/core": "workspace:*",
-    "astro": "^7.4.14",
+    "astro": "^7.5.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.1"
