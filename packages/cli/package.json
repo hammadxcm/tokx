@@ -42,7 +42,7 @@
     "terminal-link": "^5.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "tsup": "^9.0.0",
     "vitest": "^5.1.1"
   },

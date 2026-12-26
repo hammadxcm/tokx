@@ -24,13 +24,13 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
-    "@changesets/cli": "^3.0.3",
+    "@biomejs/biome": "^2.6.12",
+    "@changesets/cli": "^3.2.0",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@vitest/coverage-v8": "^5.1.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.1",
     "typescript": "^6.0.3"
   },
   "lint-staged": {
